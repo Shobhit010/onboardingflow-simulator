@@ -1,0 +1,9 @@
+{
+  "name": "OnboardingFlow Simulator",
+  "description": "A high-fidelity experimentation tool for product teams to simulate, test, and optimize mobile app onboarding experiences through realistic behavior-driven interactions and analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
